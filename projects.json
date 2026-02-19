@@ -2,7 +2,7 @@
 [
   {
     "name": "Snake game",
-    "desc": "All in one SPPU Engineering resources. Built using Java, XML and Firebase.",
+    "desc": " Built using C++, SDL2",
     "image": "sap",
     "links": {
         "code": "https://github.com/Tareq-Monowar/project150.git"
@@ -10,7 +10,7 @@
   },
   {
     "name": "Space Shooter",
-    "desc": "Native android app built using Java, XML. Retrofit & Glide dependencies. Provides different category news.",
+    "desc": "A 2D arcade-style shooting game. Built using java",
     "image": "as-shuter",
     "links": {
         "code": "https://github.com/Tareq-Monowar/OOP_bulletGame.git"
@@ -18,8 +18,8 @@
   },
   {
     "name": "Medi-web",
-    "desc": "Native android app built using Java, XML and Volley dependencies. Provides weather forecast.",
-    "image": "weatherlyandroid",
+    "desc": "Web application for booking and managing doctor appointments, including authentication and database design.",
+    "image": "android",
     "links": {
          "code": "https://github.com/Tareq-Monowar/medi-doc-web.git"
     }
