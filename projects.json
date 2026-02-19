@@ -1,0 +1,42 @@
+
+[
+  {
+    "name": "Snake game",
+    "desc": "All in one SPPU Engineering resources. Built using Java, XML and Firebase.",
+    "image": "sap",
+    "links": {
+        "code": "https://github.com/jigar-sable/sppu-prep-android"
+    }
+  },
+  {
+    "name": "Space Shooter",
+    "desc": "Native android app built using Java, XML. Retrofit & Glide dependencies. Provides different category news.",
+    "image": "as-shuter",
+    "links": {
+        "code": "https://github.com/jigar-sable/newsbox-android"
+    }
+  },
+  {
+    "name": "Medi-web",
+    "desc": "Native android app built using Java, XML and Volley dependencies. Provides weather forecast.",
+    "image": "weatherlyandroid",
+    "links": {
+         "code": "https://github.com/jigar-sable/weatherly-android"
+    }
+  },
+  {
+    "name": "Medi-web",
+    "desc": "Native android app built using Java, XML and Volley dependencies. Provides weather forecast.",
+    "image": "weatherlyandroid",
+    "links": {
+         "code": "https://github.com/jigar-sable/weatherly-android"
+    }
+  },{
+    "name": "Space Shooter",
+    "desc": "Native android app built using Java, XML. Retrofit & Glide dependencies. Provides different category news.",
+    "image": "as-shuter",
+    "links": {
+        "code": "https://github.com/jigar-sable/newsbox-android"
+    }
+  }
+]
